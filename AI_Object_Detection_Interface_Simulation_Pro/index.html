@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Object Detection Interface Simulation Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="left-panel glass">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <p>COMPUTER VISION</p>
+          <h1>AI Detection System</h1>
+        </div>
+      </div>
+
+      <div class="status-card">
+        <span class="live-dot"></span>
+        <div>
+          <strong>Live Analysis Active</strong>
+          <small>Simulated neural vision stream</small>
+        </div>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric">
+          <span id="fpsValue">60</span>
+          <small>FPS</small>
+        </div>
+        <div class="metric">
+          <span id="objectValue">0</span>
+          <small>Objects</small>
+        </div>
+        <div class="metric">
+          <span id="accuracyValue">98%</span>
+          <small>Accuracy</small>
+        </div>
+        <div class="metric">
+          <span id="latencyValue">12ms</span>
+          <small>Latency</small>
+        </div>
+      </div>
+
+      <div class="module">
+        <h2>Detection Classes</h2>
+        <ul id="classList"></ul>
+      </div>
+    </section>
+
+    <section class="vision-panel glass">
+      <div class="vision-header">
+        <div>
+          <span>CAMERA-01 / AI VISION</span>
+          <strong>Real-Time Object Detection Simulation</strong>
+        </div>
+        <div class="header-actions">
+          <button id="pauseBtn">Pause</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+      </div>
+
+      <div class="camera-frame" id="cameraFrame">
+        <canvas id="visionCanvas"></canvas>
+
+        <div class="scanline"></div>
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <div class="target-reticle" id="reticle">
+          <span></span>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-track">
+          <span class="timeline-bar"></span>
+        </div>
+        <p>Neural inference stream / simulated frame sequence</p>
+      </div>
+    </section>
+
+    <section class="right-panel glass">
+      <div class="module">
+        <h2>Detected Objects</h2>
+        <div id="detectionList" class="detection-list"></div>
+      </div>
+
+      <div class="module">
+        <h2>AI Data Stream</h2>
+        <div id="logStream" class="log-stream"></div>
+      </div>
+
+      <div class="module">
+        <h2>System Health</h2>
+        <div class="health-row">
+          <span>Model</span>
+          <strong>VisionNet-Pro</strong>
+        </div>
+        <div class="health-row">
+          <span>Input</span>
+          <strong>1920×1080</strong>
+        </div>
+        <div class="health-row">
+          <span>Mode</span>
+          <strong>Edge AI</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
